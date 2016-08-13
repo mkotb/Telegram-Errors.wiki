@@ -4,3 +4,4 @@
 * API Methods
   * [getMe](https://github.com/mkotb/Telegram-Errors/wiki/getMe)
   * [sendMessage](https://github.com/mkotb/Telegram-Errors/wiki/sendMessage)
+  * [forwardMessage](https://github.com/mkotb/Telegram-Errors/wiki/forwardMessage)
