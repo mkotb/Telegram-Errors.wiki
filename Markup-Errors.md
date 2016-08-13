@@ -17,3 +17,9 @@ Telegram will respond with "BUTTON\_URL\_INVALID" if the URL is invalid or conta
 ### callback_data
 
 If the data is more than 64 bytes, Telegram will respond with "BUTTON\_DATA\_INVALID"
+
+## KeyboardButton
+
+### request_contact and request_location
+
+If any of these are set to true in private chats, Telegram will respond with "X can be requested in a private chats only." X is either "Phone number" or "Location"
