@@ -22,4 +22,4 @@ If a parameter is not specified in the page for the parameter's method specifica
 
 ## Regarding Parameter Types
 
-If the parameter is optional and you do not provide the API the correct type for it, majority of the time it will ignore the parameter in processing.
+If the parameter is optional and you do not provide the API the correct type for it, majority of the time it will ignore the parameter in processing. There should be documentation for that field if incorrect types are handled differently for it.
