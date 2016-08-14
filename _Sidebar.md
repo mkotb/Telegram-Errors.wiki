@@ -8,3 +8,4 @@
     * [sendMessage](https://github.com/mkotb/Telegram-Errors/wiki/sendMessage)
     * [sendPhoto](https://github.com/mkotb/Telegram-Errors/wiki/sendPhoto)
     * [sendAudio](https://github.com/mkotb/Telegram-Errors/wiki/sendAudio)
+    * [sendDocument](https://github.com/mkotb/Telegram-Errors/wiki/sendDocument)
