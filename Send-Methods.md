@@ -41,3 +41,7 @@ Refer to the corresponding method documentation itself to see the API's characte
 ## caption
 
 These are for captionable types such as photos and videos. If the caption is over 200 characters long, Telegram will return "MEDIA_CAPTION_TOO_LONG"
+
+## duration
+
+These are used in types such as audio, and video. If specified a negative number, it will be changed to zero. The max duration is 86400. If more is specified, it will be set to 86400.
