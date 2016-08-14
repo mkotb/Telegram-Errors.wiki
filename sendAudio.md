@@ -1,6 +1,6 @@
-This method is quite flexible, I'll be adding notes where I can
-
 ## audio
+
+If not provided, Telegram will return "there is no audio in the request"
 
 Telegram will **not** check if the file is valid audio but the clients will not view it properly.
 
