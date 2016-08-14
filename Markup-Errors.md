@@ -1,5 +1,7 @@
 This section outlines errors sent by the API when parsing markup such as inline keyboards, reply keyboards, etc.
 
+If you do not send Telegram a JSON object, it will return "Can't parse reply keyboard markup JSON object"
+
 ## InlineKeyboardButton
 
 As sending an empty inline keyboard is completely valid, let's outline the errors that can occur with buttons:
