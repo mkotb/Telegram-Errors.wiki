@@ -18,3 +18,6 @@
     * [sendChatAction](https://github.com/mkotb/Telegram-Errors/wiki/sendChatAction)
   * [getUserProfilePhotos](https://github.com/mkotb/Telegram-Errors/wiki/getUserProfilePhotos)
   * [kickChatMember](https://github.com/mkotb/Telegram-Errors/wiki/kickChatMember)
+  * [getFile](https://github.com/mkotb/Telegram-Errors/wiki/getFile)
+  * [leaveChat](https://github.com/mkotb/Telegram-Errors/wiki/leaveChat)
+  * [unbanChatMember](https://github.com/mkotb/Telegram-Errors/wiki/unbanChatMember)
