@@ -16,3 +16,5 @@
     * [sendVenue](https://github.com/mkotb/Telegram-Errors/wiki/sendVenue)
     * [sendContact](https://github.com/mkotb/Telegram-Errors/wiki/sendContact)
     * [sendChatAction](https://github.com/mkotb/Telegram-Errors/wiki/sendChatAction)
+  * [getUserProfilePhotos](https://github.com/mkotb/Telegram-Errors/wiki/getUserProfilePhotos)
+  * [kickChatMember](https://github.com/mkotb/Telegram-Errors/wiki/kickChatMember)
