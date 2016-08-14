@@ -19,3 +19,7 @@ Refer to [Markup errors](https://github.com/mkotb/Telegram-Errors/wiki/Markup-Er
 These are parameters which accept Files either as a direct upload or, as a file id. If an invalid file id is sent, Telegram will return "Wrong persistent file_id specified: contains wrong characters or has wrong length." This means either the string is invalid or the id doesn't exist on their servers.
 
 Refer to the corresponding method documentation itself to see the API's characteristics of managing the file uploaded.
+
+## caption
+
+These are for captionable types such as photos and videos. If the caption is over 200 characters long, Telegram will return "MEDIA_CAPTION_TOO_LONG"
