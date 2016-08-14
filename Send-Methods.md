@@ -18,6 +18,24 @@ Refer to [Markup errors](https://github.com/mkotb/Telegram-Errors/wiki/Markup-Er
 
 These are parameters which accept Files either as a direct upload or, as a file id. If an invalid file id is sent, Telegram will return "Wrong persistent file_id specified: contains wrong characters or has wrong length." This means either the string is invalid or the id doesn't exist on their servers.
 
+If the InputFile is too large (>50MB), Telegram will send the following response from NGINX:
+
+```html
+<html>
+  <head>
+    <title>413 Request Entity Too Large</title>
+  </head>
+
+  <body bgcolor="white">
+    <center>
+      <h1>413 Request Entity Too Large</h1>
+    </center>
+    <hr>
+    <center>nginx/1.10.0</center>
+  </body>
+</html>
+```
+
 Refer to the corresponding method documentation itself to see the API's characteristics of managing the file uploaded.
 
 ## caption
