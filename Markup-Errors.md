@@ -20,6 +20,8 @@ Telegram will respond with "BUTTON\_URL\_INVALID" if the URL is invalid or conta
 
 If the data is more than 64 bytes, Telegram will respond with "BUTTON\_DATA\_INVALID"
 
+This MUST be sent, contradictory to the documentation. If not sent, Telegram will return "Can't parse inline keyboard button: Text buttons are unallowed in the inline keyboard"
+
 ## KeyboardButton
 
 ### request_contact and request_location
