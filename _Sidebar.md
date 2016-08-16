@@ -21,3 +21,8 @@
   * [getFile](https://github.com/mkotb/Telegram-Errors/wiki/getFile)
   * [leaveChat](https://github.com/mkotb/Telegram-Errors/wiki/leaveChat)
   * [unbanChatMember](https://github.com/mkotb/Telegram-Errors/wiki/unbanChatMember)
+  * [getChatAdministrator](https://github.com/mkotb/Telegram-Errors/wiki/getChatAdministrator)
+  * [getChatMember](https://github.com/mkotb/Telegram-Errors/wiki/getChatMember)
+  * [getChatMemberCount](https://github.com/mkotb/Telegram-Errors/wiki/getChatMembersCount)
+  * [getChat](https://github.com/mkotb/Telegram-Errors/wiki/getChat)
+  * [answerCallbackQuery](https://github.com/mkotb/Telegram-Errors/wiki/answerCallbackQuery)
