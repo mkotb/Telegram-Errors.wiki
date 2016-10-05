@@ -1,6 +1,6 @@
 If you tell the API to parse your text as Markdown or HTML, it may throw errors if the text is not formatted correctly.
 
-In the case of markdown, it will send an error with the following message: "Can't parse message text: Can't find end of the entity starting at byte offset x." In the case of HTML formatting, however, it will send an error with the following message: "Can't parse message text: Can't found end tag corresponding to start tag at byte offset x."
+In the case of markdown, it will send an error with the following message: `Can't parse message text: Can't find end of the entity starting at byte offset x.` In the case of HTML formatting, however, it will send an error with the following message: `Can't parse message text: Can't found end tag corresponding to start tag at byte offset x.`
 
 This issue may be caused by a simple typo or error, or a case where user input isn't escaped.
 
