@@ -28,7 +28,7 @@
   * [getChat](https://github.com/mkotb/Telegram-Errors/wiki/getChat)
   * [answerCallbackQuery](https://github.com/mkotb/Telegram-Errors/wiki/answerCallbackQuery)
   
-* [Updating Messages](
+* [Updating Messages](https://github.com/mkotb/Telegram-Errors/wiki/Updating-Messages)
   * \* [editMessageText](https://github.com/mkotb/Telegram-Errors/wiki/editMessageText)
   * \* [editMessageCaption](https://github.com/mkotb/Telegram-Errors/wiki/editMessageCaption)
   * \* [editMessageReplyMarkup](https://github.com/mkotb/Telegram-Errors/wiki/editMessageReplyMarkup)
