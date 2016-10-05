@@ -1,7 +1,8 @@
 * [Home](https://github.com/mkotb/Telegram-Errors/wiki)
 * [Formatting Errors](https://github.com/mkotb/Telegram-Errors/wiki/Formatting-Errors)
 * [Markup Errors](https://github.com/mkotb/Telegram-Errors/wiki/Markup-Errors)
-* API Methods
+
+* Available methods
   * [getMe](https://github.com/mkotb/Telegram-Errors/wiki/getMe)
   * [forwardMessage](https://github.com/mkotb/Telegram-Errors/wiki/forwardMessage)
   * [Send Methods](https://github.com/mkotb/Telegram-Errors/wiki/Send-Methods)
@@ -21,8 +22,16 @@
   * [getFile](https://github.com/mkotb/Telegram-Errors/wiki/getFile)
   * [leaveChat](https://github.com/mkotb/Telegram-Errors/wiki/leaveChat)
   * [unbanChatMember](https://github.com/mkotb/Telegram-Errors/wiki/unbanChatMember)
-  * [getChatAdministrator](https://github.com/mkotb/Telegram-Errors/wiki/getChatAdministrator)
+  * [getChatAdministrators](https://github.com/mkotb/Telegram-Errors/wiki/getChatAdministrators)
   * [getChatMember](https://github.com/mkotb/Telegram-Errors/wiki/getChatMember)
   * [getChatMemberCount](https://github.com/mkotb/Telegram-Errors/wiki/getChatMembersCount)
   * [getChat](https://github.com/mkotb/Telegram-Errors/wiki/getChat)
   * [answerCallbackQuery](https://github.com/mkotb/Telegram-Errors/wiki/answerCallbackQuery)
+  
+* [Updating Messages](
+  * \* [editMessageText](https://github.com/mkotb/Telegram-Errors/wiki/editMessageText)
+  * \* [editMessageCaption](https://github.com/mkotb/Telegram-Errors/wiki/editMessageCaption)
+  * \* [editMessageReplyMarkup](https://github.com/mkotb/Telegram-Errors/wiki/editMessageReplyMarkup)
+  
+* Inline Mode
+  * \* 
