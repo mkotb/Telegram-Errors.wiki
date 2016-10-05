@@ -1,6 +1,7 @@
 * [Home](https://github.com/mkotb/Telegram-Errors/wiki)
 * [Formatting Errors](https://github.com/mkotb/Telegram-Errors/wiki/Formatting-Errors)
 * [Markup Errors](https://github.com/mkotb/Telegram-Errors/wiki/Markup-Errors)
+
 * Available methods
   * [getMe](https://github.com/mkotb/Telegram-Errors/wiki/getMe)
   * [forwardMessage](https://github.com/mkotb/Telegram-Errors/wiki/forwardMessage)
@@ -26,5 +27,11 @@
   * [getChatMemberCount](https://github.com/mkotb/Telegram-Errors/wiki/getChatMembersCount)
   * [getChat](https://github.com/mkotb/Telegram-Errors/wiki/getChat)
   * [answerCallbackQuery](https://github.com/mkotb/Telegram-Errors/wiki/answerCallbackQuery)
-* Updating Messages
-  * [editMessageText](https://github.com/mkotb/Telegram-Errors/wiki/editMessageText)
+  
+* [Updating Messages](
+  * \* [editMessageText](https://github.com/mkotb/Telegram-Errors/wiki/editMessageText)
+  * \* [editMessageCaption](https://github.com/mkotb/Telegram-Errors/wiki/editMessageCaption)
+  * \* [editMessageReplyMarkup](https://github.com/mkotb/Telegram-Errors/wiki/editMessageReplyMarkup)
+  
+* Inline Mode
+  * \* 
